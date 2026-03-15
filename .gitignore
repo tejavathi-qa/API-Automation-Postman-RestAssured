@@ -1,0 +1,10 @@
+target/
+.idea/
+.settings/
+.project/
+.classpath/
+node_modules/
+newman/
+reports/
+*.log
+.DS_Store
